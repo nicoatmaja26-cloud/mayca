@@ -1,0 +1,2 @@
+# mayca
+tugas uas sainsdata
